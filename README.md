@@ -1,6 +1,6 @@
 # Mi agenda
 
-Calendario, eventos y pendientes para celular y computadora.
+Calendario, eventos y pendientes para celular y computadora
 
 - index.html: la app completa
 - config.js: los datos de Supabase para sincronizar (si están vacíos, no sincroniza)
